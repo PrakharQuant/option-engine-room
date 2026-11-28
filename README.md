@@ -6,6 +6,16 @@ Models are machines. Each term in the SDE is an engine. Adding or swapping engin
 
 **Live site:** [https://prakharquant.github.io/option-engine-room/](https://prakharquant.github.io/option-engine-room/)
 
+## Important: GitHub Pages source
+
+For the full interactive site with rendered equations and working navigation:
+
+1. Go to **Settings → Pages**
+2. Under **Build and deployment** set **Source** to **GitHub Actions**
+3. The workflow in `.github/workflows/pages.yml` will then deploy the built MkDocs site automatically on every push to `main`.
+
+(Deploying from the `docs/` folder only serves raw Markdown and produces 404s on subpages.)
+
 ## Quick start
 
 ```bash
