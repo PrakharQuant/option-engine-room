@@ -42,4 +42,4 @@ The **Linkage** engine (\(\rho\)) is present in both Heston and SABR. It creates
 **Built by [Prakhar Gupta](https://github.com/PrakharQuant)**  
 [![Gmail](https://img.shields.io/badge/Gmail-bestofprakhar@gmail.com-red?logo=gmail)](mailto:bestofprakhar@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Prakhar%20Gupta-blue?logo=linkedin)](https://www.linkedin.com/in/prakhar-gupta-5b7250372)
-[![X](https://img.shields.io/badge/X-@PrakharQuant-black?logo=x)](https://x.com/PrakharQuant)
+[![@PrakharQuant](https://img.shields.io/badge/@PrakharQuant-black?logo=x&logoColor=white)](https://x.com/PrakharQuant)
