@@ -1,0 +1,25 @@
+/* Engine colours — colour-blind safe, consistent everywhere */
+:root {
+  --engine-drift: #0072B2;
+  --engine-noise: #E69F00;
+  --engine-jump: #D55E00;
+  --engine-rubber: #009E73;
+  --engine-volnoise: #CC79A7;
+  --engine-linkage: #F0E442;
+  --engine-beta: #999999;
+}
+
+.engine-drift { color: var(--engine-drift); font-weight: 600; }
+.engine-noise { color: var(--engine-noise); font-weight: 600; }
+.engine-jump { color: var(--engine-jump); font-weight: 600; }
+.engine-rubber { color: var(--engine-rubber); font-weight: 600; }
+.engine-volnoise { color: var(--engine-volnoise); font-weight: 600; }
+.engine-linkage { color: var(--engine-linkage); font-weight: 600; }
+.engine-beta { color: var(--engine-beta); font-weight: 600; }
+
+.engine-table td:nth-child(2) { font-weight: 600; }
+
+/* Footer credit */
+.md-footer-meta__inner {
+  font-size: 0.75rem;
+}
