@@ -1,0 +1,76 @@
+site_name: Option Engine Room
+site_description: Teaching Black-Scholes, Merton, Heston and SABR through an engine mental model
+site_author: Prakhar Gupta
+site_url: https://prakharquant.github.io/option-engine-room/
+repo_url: https://github.com/PrakharQuant/option-engine-room
+repo_name: PrakharQuant/option-engine-room
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - toc.integrate
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search
+
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - md_in_html
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - https://cdn.plot.ly/plotly-2.27.0.min.js
+
+extra_css:
+  - css/engines.css
+
+nav:
+  - Home: index.md
+  - Models:
+    - Black-Scholes: black_scholes.md
+    - Merton Jump Diffusion: merton.md
+    - Heston: heston.md
+    - SABR: sabr.md
+  - Labs:
+    - Storm Persistence: storm_persistence.md
+    - Smile Lab: smile_lab.md
+    - Engine Toggle Simulator: engine_simulator.md
+  - Reference:
+    - Glossary: glossary.md
+    - References: references.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/PrakharQuant
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/prakhar-gupta-5b7250372
+    - icon: fontawesome/brands/twitter
+      link: https://x.com/PrakharQuant
+    - icon: fontawesome/solid/envelope
+      link: mailto:bestofprakhar@gmail.com
